@@ -4,15 +4,38 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sihao (Daniel) Liu | Computational Neuroscience & Machine Learning</title>
-  <meta name="description" content="Personal website of Sihao (Daniel) Liu — PhD Researcher in Computational Neuroscience at UCL and Machine Learning Engineer at PhyT." />
+  <meta name="description" content="Personal website of Sihao (Daniel) Liu — PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
   <meta name="author" content="Sihao (Daniel) Liu" />
+  <link rel="canonical" href="https://cngzlsh.github.io/" />
+
+  <!-- Link previews (LinkedIn, Slack, X, etc.) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cngzlsh.github.io/" />
+  <meta property="og:site_name" content="Sihao (Daniel) Liu" />
+  <meta property="og:title" content="Sihao (Daniel) Liu | Computational Neuroscience &amp; Machine Learning" />
+  <meta property="og:description" content="PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Sihao (Daniel) Liu | Computational Neuroscience &amp; Machine Learning" />
+  <meta name="twitter:description" content="PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
 
   <!-- Google Fonts for clean & professional typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
+
+  <!-- Apply saved/system theme before first paint to avoid a light-mode flash -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (!theme) {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
 </head>
 <body>
 
@@ -23,15 +46,17 @@
         Sihao (Daniel) Liu
         <span class="nav-brand-sub">/ UCL &amp; PhyT</span>
       </a>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <ul class="nav-links">
+      <div class="nav-actions">
+        <ul class="nav-links" id="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#research">Publications</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#skills">Skills</a></li>
+          <li><a href="#awards">Awards</a></li>
           <li><a href="#resources">Resources</a></li>
+          <li><a href="#trivia">Personal</a></li>
         </ul>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
           <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -39,6 +64,12 @@
           </svg>
           <svg id="sun-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 9H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+        </button>
+        <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path class="icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="icon-close" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
       </div>
@@ -52,10 +83,10 @@
       <div class="hero-subtitle">
         <span>PhD Researcher in Computational Neuroscience</span>
         <span style="color: var(--text-light); font-weight: 300;">•</span>
-        <span>Machine Learning Engineer</span>
+        <span>Machine Learning Research Engineer</span>
       </div>
       <p class="hero-desc">
-        I am a PhD candidate at <b>University College London (UCL)</b> advised by <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> in the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a> and Prof. Jennifer Bizley. I also work as a Machine Learning Research Engineer at the <a href="https://www.phytapp.com" target="_blank" rel="noopener">GetFitta Group</a>, building AI solutions for healthcare, where I co-developped the Phyt app. My research focuses on the theoretical models of egocentric (self-centred) and allocentric (world-centred) representations in the hippocampus, driven by multi-modal sensory inputs. I use a variety of ML and software tools including recurrent neural networks, VR behavioral environments, approximate Bayesian inference, and robust production machine learning.
+        I am a PhD candidate at <b>University College London (UCL)</b> advised by <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> in the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a> and Prof. Jennifer Bizley. I also work as a Machine Learning Research Engineer at the <a href="https://www.phytapp.com" target="_blank" rel="noopener">GetFitta Group</a>, building AI solutions for healthcare, where I co-developed the Phyt app. My research focuses on the theoretical models of egocentric (self-centred) and allocentric (world-centred) representations in the hippocampus, driven by multi-modal sensory inputs. I use a variety of ML and software tools including recurrent neural networks, VR behavioral environments, approximate Bayesian inference, and robust production machine learning.
       </p>
       
       <!-- Contact and External Links -->
@@ -78,7 +109,7 @@
           </svg>
           <span>LinkedIn</span>
         </a>
-        <a href="https://arxiv.org/abs/2211.12935" target="_blank" rel="noopener" class="btn-badge" title="arXiv Author Profile">
+        <a href="https://arxiv.org/abs/2211.12935" target="_blank" rel="noopener" class="btn-badge" title="arXiv">
           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
           </svg>
@@ -110,7 +141,7 @@
         <article class="card">
           <div class="card-header">
             <div>
-              <h3 class="card-title">Machine Learning Engineer</h3>
+              <h3 class="card-title">Machine Learning Research Engineer</h3>
               <div class="card-subtitle">The GetFitta Group &bull; AI for Healthcare Startup</div>
             </div>
             <span class="card-meta">Oct 2025 – Present</span>
@@ -175,7 +206,7 @@
           </div>
           <div class="card-body">
             <p><b>Thesis / Research Topic:</b> <i>Disentangling Sensory Drivers of Spatial Codes with Recurrent Audiovisual Models</i></p>
-            <p><b>Advisor:</b> <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a></p>
+            <p><b>Advisors:</b> <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> &amp; Prof. Jennifer Bizley</p>
             <ul>
               <li>Built the experimental platform end to end: a Unity VR environment with spatially rendered audio and a scripted agent that navigates predefined trajectories, generating synchronised audiovisual streams as model input.</li>
               <li>Trained multimodal audiovisual models on the resulting data to separate the sensory contributions driving spatial representations.</li>
@@ -210,13 +241,13 @@
         <article class="card">
           <div class="card-header">
             <div>
-              <h3 class="card-title">BSc in Statistics and Neuroscience</h3>
+              <h3 class="card-title">BSc in Natural Sciences</h3>
               <div class="card-subtitle">University College London (UCL)</div>
             </div>
             <span class="card-meta">2018 – 2021</span>
           </div>
           <div class="card-body">
-            <p>Natural Sciences programme: Major in Neuroscience, minor in Mathematics and Statistics.</p>
+            <p>Major in Neuroscience, minor in Mathematics and Statistics.</p>
           </div>
         </article>
       </div>
@@ -233,15 +264,15 @@
         <h2 class="section-title">Publications &amp; Presentations</h2>
       </div>
 
-      <!-- Preprint: Sensory Geometry -->
+      <!-- ICLR Poster: Sensory Geometry -->
       <div class="pub-item">
         <div class="pub-header">
-          <span class="type-pill">Preprint</span>
+          <span class="type-pill">Poster</span>
           <span class="card-meta">2026</span>
         </div>
         <h3 class="pub-title">Sensory Geometry Sets the Reference Frame of Multimodal Spatial Codes</h3>
         <div class="pub-authors"><b>Liu, S.</b>, Abrate, M., Bizley, J., &amp; Barry, C.</div>
-        <div class="pub-venue">Submitted to ICLR 2027</div>
+        <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR) 2027</div>
       </div>
 
       <!-- Preprint -->
@@ -620,7 +651,7 @@
       </div>
       <div class="card">
         <p class="card-body">
-          I was born in Guangzhou (formerly known as Canton), China and moved to read in a boarding school in Bedfordshire, England, where I later became a permanent resident. I am an <a href="http://www.bedfordschool.org.uk/association/ob-club/" target="_blank" rel="noopener">Old Bedfordian</a>. I also have family in Malaysia, Australia, Scotland, and the United States. I speak English, Cantonese, Mandarin, as well as conversational German and Spanish.
+          I was born in Guangzhou (formerly known as Canton), China and moved to read at <a href="https://www.bedfordschool.org.uk/about-us/co-ed/" target="_blank" rel="noopener">Bedford School</a>, a boarding school in Bedfordshire, England, where I later became a permanent resident. I am an <a href="https://www.bedfordschool.org.uk/community/ob-club/" target="_blank" rel="noopener">Old Bedfordian</a>. I also have family in Malaysia, Australia, Scotland, and the United States. I speak English, Cantonese, Mandarin, as well as conversational German and Spanish.
         </p>
       </div>
     </section>
@@ -654,31 +685,61 @@
       }
     }
 
-    // Determine initial theme
-    const savedTheme = localStorage.getItem('theme');
-    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    
-    if (savedTheme) {
-      applyTheme(savedTheme);
-    } else if (prefersDark) {
-      applyTheme('dark');
-    } else {
-      applyTheme('light');
+    // localStorage can throw when storage is blocked (e.g. some privacy modes)
+    function getSavedTheme() {
+      try { return localStorage.getItem('theme'); } catch (e) { return null; }
     }
+    function saveTheme(theme) {
+      try { localStorage.setItem('theme', theme); } catch (e) {}
+    }
+
+    // Initial theme was set in <head>; sync the toggle icons to it
+    applyTheme(document.documentElement.getAttribute('data-theme') || 'light');
 
     // Toggle on button click
     toggleBtn.addEventListener('click', () => {
       const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-      localStorage.setItem('theme', newTheme);
+      saveTheme(newTheme);
       applyTheme(newTheme);
     });
 
     // Listen for system theme changes if user has no explicit preference saved
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
-      if (!localStorage.getItem('theme')) {
-        applyTheme(e.matches ? 'dark' : 'light');
+    if (window.matchMedia) {
+      const mq = window.matchMedia('(prefers-color-scheme: dark)');
+      const onChange = e => {
+        if (!getSavedTheme()) applyTheme(e.matches ? 'dark' : 'light');
+      };
+      if (mq.addEventListener) mq.addEventListener('change', onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+
+    // Mobile menu
+    const navBar = document.querySelector('.nav-bar');
+    const menuBtn = document.getElementById('nav-menu-btn');
+
+    function setMenuOpen(open) {
+      navBar.classList.toggle('menu-open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+
+    menuBtn.addEventListener('click', () => {
+      setMenuOpen(!navBar.classList.contains('menu-open'));
+    });
+
+    // Close after choosing a section, pressing Escape, or clicking outside the nav
+    document.querySelectorAll('#nav-links a').forEach(link => {
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && navBar.classList.contains('menu-open')) {
+        setMenuOpen(false);
+        menuBtn.focus();
       }
+    });
+    document.addEventListener('click', e => {
+      if (!navBar.contains(e.target)) setMenuOpen(false);
     });
 
     // Update copyright year dynamically

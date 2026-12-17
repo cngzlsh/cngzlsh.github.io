@@ -85,7 +85,7 @@ body {
 }
 
 .nav-container {
-  max-width: 900px;
+  max-width: 1140px; /* wider than content so all section links fit on one line */
   margin: 0 auto;
   padding: 0.75rem 1.25rem;
   display: flex;
@@ -112,7 +112,7 @@ body {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1rem;
   list-style: none;
 }
 
@@ -128,8 +128,15 @@ body {
   color: var(--primary);
 }
 
-/* Theme Toggle Button */
-.theme-toggle {
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* Theme Toggle & Menu Buttons */
+.theme-toggle,
+.nav-menu-btn {
   background: var(--bg-card-subtle);
   border: 1px solid var(--border-color);
   color: var(--text-main);
@@ -143,15 +150,25 @@ body {
   height: 36px;
   transition: var(--transition);
 }
-.theme-toggle:hover {
+.theme-toggle:hover,
+.nav-menu-btn:hover {
   border-color: var(--primary);
   color: var(--primary);
   transform: scale(1.05);
 }
-.theme-toggle svg {
+.theme-toggle svg,
+.nav-menu-btn svg {
   width: 18px;
   height: 18px;
 }
+
+/* Menu button: only shown when the links collapse (see media query below) */
+.nav-menu-btn {
+  display: none;
+}
+.nav-menu-btn .icon-close { display: none; }
+.nav-bar.menu-open .nav-menu-btn .icon-open { display: none; }
+.nav-bar.menu-open .nav-menu-btn .icon-close { display: inline; }
 
 /* Main Container */
 .container {
@@ -278,7 +295,7 @@ section {
 }
 
 .card:hover {
-  border-color: rgba(37, 99, 235, 0.4);
+  border-color: color-mix(in srgb, var(--primary) 40%, transparent);
   box-shadow: var(--shadow-md);
 }
 
@@ -344,7 +361,7 @@ section {
 }
 
 .pub-item:hover {
-  border-color: rgba(37, 99, 235, 0.4);
+  border-color: color-mix(in srgb, var(--primary) 40%, transparent);
   box-shadow: var(--shadow-md);
 }
 
@@ -584,11 +601,49 @@ footer {
   .hero-subtitle {
     font-size: 1rem;
   }
-  .nav-links {
-    display: none; /* simple mobile view, keeps it clean */
-  }
   .card-header {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Collapsed navigation: links move into a dropdown behind the menu button */
+@media (max-width: 1140px) {
+  .nav-menu-btn {
+    display: flex;
+  }
+  .nav-actions {
+    gap: 0.5rem;
+  }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.5rem 1rem 0.75rem;
+    background: var(--bg-page);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow-md);
+  }
+  .nav-bar.menu-open .nav-links {
+    display: flex;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.6rem 0.25rem;
+    font-size: 1rem;
+  }
+  .nav-links li + li {
+    border-top: 1px solid var(--border-subtle);
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-brand-sub {
+    display: none;
   }
 }
