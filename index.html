@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sihao (Daniel) Liu | Computational Neuroscience & Machine Learning</title>
-  <meta name="description" content="Personal website of Sihao (Daniel) Liu — PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
+  <meta name="description" content="Personal website of Sihao (Daniel) Liu — PhD Researcher in Computational Neuroscience at UCL and Founding Engineer at PhyT." />
   <meta name="author" content="Sihao (Daniel) Liu" />
   <link rel="canonical" href="https://cngzlsh.github.io/" />
 
@@ -13,10 +13,10 @@
   <meta property="og:url" content="https://cngzlsh.github.io/" />
   <meta property="og:site_name" content="Sihao (Daniel) Liu" />
   <meta property="og:title" content="Sihao (Daniel) Liu | Computational Neuroscience &amp; Machine Learning" />
-  <meta property="og:description" content="PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
+  <meta property="og:description" content="PhD Researcher in Computational Neuroscience at UCL and Founding Engineer at PhyT." />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Sihao (Daniel) Liu | Computational Neuroscience &amp; Machine Learning" />
-  <meta name="twitter:description" content="PhD Researcher in Computational Neuroscience at UCL and Machine Learning Research Engineer at PhyT." />
+  <meta name="twitter:description" content="PhD Researcher in Computational Neuroscience at UCL and Founding Engineer at PhyT." />
 
   <!-- Google Fonts for clean & professional typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -79,10 +79,10 @@
       <div class="hero-subtitle">
         <span>PhD Researcher in Computational Neuroscience</span>
         <span style="color: var(--text-light); font-weight: 300;">•</span>
-        <span>Machine Learning Research Engineer</span>
+        <span>Founding Engineer</span>
       </div>
       <p class="hero-desc">
-        I am a PhD candidate at <b>University College London (UCL)</b> advised by <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> in the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a> and Prof. Jennifer Bizley. I also work as a Machine Learning Research Engineer at the <a href="https://www.phytapp.com" target="_blank" rel="noopener">GetFitta Group</a>, building AI solutions for healthcare, where I co-developed the Phyt app. My research focuses on the theoretical models of egocentric (self-centred) and allocentric (world-centred) representations in the hippocampus, driven by multi-modal sensory inputs. I use a variety of ML and software tools including recurrent neural networks, VR behavioral environments, approximate Bayesian inference, and robust production machine learning.
+        I am a PhD candidate at <b>University College London (UCL)</b> advised by <a href="https://www.ucl.ac.uk/biosciences/people/caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> in the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a> and Prof. Jennifer Bizley. I also work as a Founding Engineer at the <a href="https://www.phytapp.com" target="_blank" rel="noopener">GetFitta Group</a>, building AI solutions for healthcare, where I co-developed the Phyt app. My research focuses on the theoretical models of egocentric (self-centred) and allocentric (world-centred) representations in the hippocampus, driven by multi-modal sensory inputs. I use a variety of ML and software tools including recurrent neural networks, VR behavioral environments, approximate Bayesian inference, and robust production machine learning.
       </p>
       
       <!-- Contact and External Links -->
@@ -137,7 +137,7 @@
         <article class="card">
           <div class="card-header">
             <div>
-              <h3 class="card-title">Machine Learning Research Engineer</h3>
+              <h3 class="card-title">Founding Engineer</h3>
               <div class="card-subtitle">The GetFitta Group &bull; AI for Healthcare Startup</div>
             </div>
             <span class="card-meta">Oct 2025 – Present</span>
@@ -264,11 +264,26 @@
       <div class="pub-item">
         <div class="pub-header">
           <span class="type-pill">Poster</span>
-          <span class="card-meta">2026</span>
+          <span class="card-meta">2027</span>
         </div>
         <h3 class="pub-title">Sensory Geometry Sets the Reference Frame of Multimodal Spatial Codes</h3>
         <div class="pub-authors"><b>Liu, S.</b>, Abrate, M., Bizley, J., &amp; Barry, C.</div>
         <div class="pub-venue">The Fifteenth International Conference on Learning Representations (ICLR) 2027</div>
+        <div class="pub-figures">
+          <a href="https://openreview.net/forum?id=JduaNIDbtl" target="_blank" rel="noopener" title="Two arenas with different speaker layouts (from Figure 1)">
+            <img src="images/iclr2027-arenas.png" width="1072" height="484" loading="lazy" alt="Top-down diagrams of two square virtual arenas with a sample trajectory: one with a speaker in each quadrant, one with all four speakers along the horizontal midline." />
+          </a>
+          <a href="https://openreview.net/forum?id=JduaNIDbtl" target="_blank" rel="noopener" title="Rate maps of an auditory (blue) and a visual (orange) unit at four headings (from Figure 2)">
+            <img src="images/iclr2027-ratemaps.png" width="569" height="484" loading="lazy" alt="Rate maps at four headings: an auditory unit keeps the same map at every heading (allocentricity 0.98), while a visual unit's map changes with heading (allocentricity -0.13)." />
+          </a>
+        </div>
+        <details class="pub-abstract">
+          <summary>Abstract</summary>
+          <p class="pub-desc">Recurrent networks trained by self-supervised predictive learning develop spatial representations resembling those of the hippocampal formation, constructing a world-centred (allocentric) map from egocentric input. Such work has relied almost exclusively on vision. Yet the hippocampus integrates multiple senses: place cells, which fire at a given location largely irrespective of heading, are shaped by visual, auditory and other cues. Here we ask how the available senses determine whether the resulting code is anchored to the world or to the agent. A virtual arena provides first-person vision and binaural audio from four speakers, one per quadrant. Networks receiving one or both modalities are trained to predict sensory input one second ahead from the current input and self-motion signals. We measure the allocentricity of their latent codes: how consistently a unit represents a location independent of heading (1 = complete invariance). Allocentricity, near zero before training, emerges in every trained network but unequally across modalities: 0.677 ± 0.010 for audition against 0.363 ± 0.033 for vision. We show that this difference arises from the geometry of the signals: what the agent sees depends on heading as well as position, whereas what it hears from the surrounding speakers depends mainly on position. Retraining with the same speakers in a line, so that sound too depends on heading along one axis, leads to a 40% drop in auditory allocentricity. The same holds for what the network predicts: with identical inputs, predicting the scene in world-centred rather than head-centred coordinates yields a more allocentric code (0.775 ± 0.014 vs 0.220 ± 0.010). With both modalities, the code is nearly as allocentric as with audition alone, and removing vision raises it further; when audition is made ambiguous along one axis, vision resolves that axis without altering the frame. Hippocampal spatial codes should therefore reflect the geometry of the available signals rather than the senses themselves: removing a sense need not degrade the map and, if its signal depends on heading, may even stabilise it across directions.</p>
+        </details>
+        <div class="pub-links">
+          <a href="https://openreview.net/forum?id=JduaNIDbtl" target="_blank" rel="noopener" class="link-badge">OpenReview</a>
+        </div>
       </div>
 
       <!-- Preprint -->
@@ -335,27 +350,27 @@
             <div>
               <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
                 <span class="type-pill">Fun Project &bull; Open Source</span>
-                <span class="card-meta">2026</span>
+                <span class="card-meta">Aug 2026</span>
               </div>
-              <h3 class="card-title">Hippocampal Literature RAG Assistant</h3>
-              <div class="card-subtitle">Local Retrieval-Augmented Generation over Neuroscience Papers</div>
+              <h3 class="card-title">LLM Fine-Tuning for Citation-Grounded Question Answering</h3>
+              <div class="card-subtitle">LoRA Fine-Tuning on Top of a Local RAG System over Neuroscience Papers</div>
             </div>
           </div>
           <div class="card-body">
             <p>
-              An end-to-end local RAG assistant indexing 70+ neuroscience and spatial navigation papers (place cells, grid cells, cognitive mapping, predictive learning, and the Tolman-Eichenbaum Machine). Embeds literature chunks using Hugging Face <code>bge-small-en-v1.5</code>, persists vector embeddings in ChromaDB, and performs real-time streaming conversational Q&amp;A with source grounding and page citations using local Ollama LLMs and an interactive Gradio web UI.
+              LoRA fine-tuning of Mistral 7B (2&times;A100, PyTorch DDP, SLURM) on top of a local RAG system (ChromaDB) over 40 neuroscience papers, evaluating answer correctness, citation precision and abstention against the base model.
             </p>
             <div class="skill-tags" style="margin-top: 0.75rem; margin-bottom: 0.85rem;">
+              <span class="skill-tag">LoRA</span>
+              <span class="skill-tag">Mistral 7B</span>
+              <span class="skill-tag">PyTorch DDP</span>
+              <span class="skill-tag">SLURM</span>
               <span class="skill-tag">RAG</span>
-              <span class="skill-tag">LangChain</span>
               <span class="skill-tag">ChromaDB</span>
-              <span class="skill-tag">HuggingFace Embeddings</span>
-              <span class="skill-tag">Ollama / Qwen2.5</span>
-              <span class="skill-tag">Gradio</span>
               <span class="skill-tag">Python</span>
             </div>
             <div class="pub-links">
-              <a href="https://github.com/cngzlsh/hippocampus_rag" target="_blank" rel="noopener" class="link-badge">
+              <a href="https://github.com/cngzlsh/rag_multimodal_hippocampus" target="_blank" rel="noopener" class="link-badge">
                 <svg fill="currentColor" viewBox="0 0 24 24" width="14" height="14" style="margin-right: 0.35rem;">
                   <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
                 </svg>
@@ -364,112 +379,6 @@
             </div>
           </div>
         </article>
-      </div>
-    </section>
-
-    <!-- Technical Skills Section -->
-    <section id="skills">
-      <div class="section-header">
-        <span class="section-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-          </svg>
-        </span>
-        <h2 class="section-title">Technical Skills</h2>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-card">
-          <div class="skill-card-title">Languages</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Python</span>
-            <span class="skill-tag">TypeScript</span>
-            <span class="skill-tag">SQL</span>
-            <span class="skill-tag">HTML/CSS</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-title">ML &amp; Deep Learning</div>
-          <div class="skill-tags">
-            <span class="skill-tag">PyTorch</span>
-            <span class="skill-tag">NumPy</span>
-            <span class="skill-tag">pandas</span>
-            <span class="skill-tag">scikit-learn</span>
-            <span class="skill-tag">Transformers</span>
-            <span class="skill-tag">RNNs / LSTMs</span>
-            <span class="skill-tag">Regression Modelling</span>
-            <span class="skill-tag">Model Calibration</span>
-            <span class="skill-tag">KDE</span>
-            <span class="skill-tag">Outlier Detection</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-title">Computer Vision</div>
-          <div class="skill-tags">
-            <span class="skill-tag">Pose Estimation (MediaPipe)</span>
-            <span class="skill-tag">Semantic Segmentation</span>
-            <span class="skill-tag">Image Measurement Extraction</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-title">Scientific Computing</div>
-          <div class="skill-tags">
-            <span class="skill-tag">NEURON</span>
-            <span class="skill-tag">Brian2</span>
-            <span class="skill-tag">Spiking Neural Networks</span>
-            <span class="skill-tag">Unity VR</span>
-          </div>
-        </div>
-
-        <div class="skill-card" style="grid-column: 1 / -1;">
-          <div class="skill-card-title">Tools &amp; Cloud Infrastructure</div>
-          <div class="skill-tags">
-            <span class="skill-tag">AWS (Lambda, S3)</span>
-            <span class="skill-tag">Docker</span>
-            <span class="skill-tag">PostgreSQL</span>
-            <span class="skill-tag">SQLite</span>
-            <span class="skill-tag">Git</span>
-            <span class="skill-tag">GitHub Actions CI</span>
-            <span class="skill-tag">Weights &amp; Biases (W&amp;B)</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Awards Section -->
-    <section id="awards">
-      <div class="section-header">
-        <span class="section-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-          </svg>
-        </span>
-        <h2 class="section-title">Awards &amp; Honors</h2>
-      </div>
-
-      <div class="award-card">
-        <div class="award-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
-            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.715-5.349L11 6.477V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.477L6.237 7.582l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z" clip-rule="evenodd" />
-          </svg>
-        </div>
-        <div class="award-text">
-          <b>Fully funded PhD Studentship</b> &bull; UKRI BBSRC LIDo Doctoral Training Partnership
-        </div>
-      </div>
-
-      <div class="award-card">
-        <div class="award-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
-            <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1.323l3.954 1.582 1.599-.8a1 1 0 01.894 1.79l-1.233.616 1.738 5.42a1 1 0 01-.285 1.05A3.989 3.989 0 0115 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.715-5.349L11 6.477V16h2a1 1 0 110 2H7a1 1 0 110-2h2V6.477L6.237 7.582l1.715 5.349a1 1 0 01-.285 1.05A3.989 3.989 0 015 15a3.989 3.989 0 01-2.667-1.019 1 1 0 01-.285-1.05l1.738-5.42-1.233-.617a1 1 0 01.894-1.788l1.599.799L9 4.323V3a1 1 0 011-1z" clip-rule="evenodd" />
-          </svg>
-        </div>
-        <div class="award-text">
-          <b>UCL International Scholar Award</b> for Doctoral Training Centres (ISAD)
-        </div>
       </div>
     </section>
 
@@ -632,23 +541,6 @@
             &bull; <a href="https://medium.com/@cngzlsh/a-friendly-ish-introduction-to-neural-representations-of-uncertainty-2a6157b5cea0" target="_blank" rel="noopener"><b>A Friendly(-ish?) Introduction to Neural Representations of Uncertainty</b></a> on Medium.
           </p>
         </div>
-      </div>
-    </section>
-
-    <!-- Trivia & About Bio -->
-    <section id="trivia">
-      <div class="section-header">
-        <span class="section-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-        </span>
-        <h2 class="section-title">Personal</h2>
-      </div>
-      <div class="card">
-        <p class="card-body">
-          I was born in Guangzhou (formerly known as Canton), China and moved to read at <a href="https://www.bedfordschool.org.uk/about-us/co-ed/" target="_blank" rel="noopener">Bedford School</a>, a boarding school in Bedfordshire, England, where I later became a permanent resident. I am an <a href="https://www.bedfordschool.org.uk/community/ob-club/" target="_blank" rel="noopener">Old Bedfordian</a>. I also have family in Malaysia, Australia, Scotland, and the United States. I speak English, Cantonese, Mandarin, as well as conversational German and Spanish.
-        </p>
       </div>
     </section>
 
