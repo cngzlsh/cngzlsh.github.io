@@ -423,7 +423,8 @@ section {
   margin: 0.85rem 0;
 }
 
-.pub-figures a {
+.pub-figures a,
+.pub-figures span {
   display: block;
   max-width: 100%;
   background: #ffffff;
