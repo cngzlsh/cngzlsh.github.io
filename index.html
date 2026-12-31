@@ -282,7 +282,7 @@
           <p class="pub-desc">Recurrent networks trained by self-supervised predictive learning develop spatial representations resembling those of the hippocampal formation, constructing a world-centred (allocentric) map from egocentric input. Such work has relied almost exclusively on vision. Yet the hippocampus integrates multiple senses: place cells, which fire at a given location largely irrespective of heading, are shaped by visual, auditory and other cues. Here we ask how the available senses determine whether the resulting code is anchored to the world or to the agent. A virtual arena provides first-person vision and binaural audio from four speakers, one per quadrant. Networks receiving one or both modalities are trained to predict sensory input one second ahead from the current input and self-motion signals. We measure the allocentricity of their latent codes: how consistently a unit represents a location independent of heading (1 = complete invariance). Allocentricity, near zero before training, emerges in every trained network but unequally across modalities: 0.677 ± 0.010 for audition against 0.363 ± 0.033 for vision. We show that this difference arises from the geometry of the signals: what the agent sees depends on heading as well as position, whereas what it hears from the surrounding speakers depends mainly on position. Retraining with the same speakers in a line, so that sound too depends on heading along one axis, leads to a 40% drop in auditory allocentricity. The same holds for what the network predicts: with identical inputs, predicting the scene in world-centred rather than head-centred coordinates yields a more allocentric code (0.775 ± 0.014 vs 0.220 ± 0.010). With both modalities, the code is nearly as allocentric as with audition alone, and removing vision raises it further; when audition is made ambiguous along one axis, vision resolves that axis without altering the frame. Hippocampal spatial codes should therefore reflect the geometry of the available signals rather than the senses themselves: removing a sense need not degrade the map and, if its signal depends on heading, may even stabilise it across directions.</p>
         </details>
         <div class="pub-links">
-          <a href="https://openreview.net/forum?id=JduaNIDbtl" target="_blank" rel="noopener" class="link-badge">OpenReview</a>
+          <a href="https://openreview.net/forum?id=JduaNIDbtl" target="_blank" rel="noopener" class="link-badge">Full Paper (OpenReview)</a>
         </div>
       </div>
 
@@ -297,7 +297,7 @@
         <div class="pub-venue">arXiv:2211.12935</div>
         <p class="pub-desc">Showed MLPs and LSTMs learn the input–output mapping of simulated hippocampal circuits data-efficiently and generalise zero-shot to unseen environments.</p>
         <div class="pub-links">
-          <a href="https://arxiv.org/abs/2211.12935" target="_blank" rel="noopener" class="link-badge">arXiv Paper</a>
+          <a href="https://arxiv.org/abs/2211.12935" target="_blank" rel="noopener" class="link-badge">Full Paper (arXiv)</a>
           <a href="https://arxiv.org/pdf/2211.12935.pdf" target="_blank" rel="noopener" class="link-badge">PDF</a>
         </div>
       </div>
@@ -305,11 +305,22 @@
       <!-- Poster -->
       <div class="pub-item">
         <div class="pub-header">
-          <span class="type-pill">Poster (First Author)</span>
+          <span class="type-pill">Poster</span>
           <span class="card-meta">Halifax &bull; July 2026</span>
         </div>
         <h3 class="pub-title">Disentangling Sensory Drivers of Spatial Codes with Recurrent Audiovisual Models in VR</h3>
         <div class="pub-venue">35th Annual Computational Neuroscience Meeting (CNS*2026)</div>
+        <div class="pub-figures pub-figures-sm">
+          <a href="https://cns2026.sched.com/event/2PxKT/p006-disentangling-sensory-drivers-of-spatial-codes-with-recurrent-audiovisual-models-in-vr" target="_blank" rel="noopener" title="Model architecture and pipeline">
+            <img src="images/cns2026-model.png" width="502" height="150" loading="lazy" alt="Model pipeline: visual frames and binaural audio are encoded into an embedding which, with motion signals, drives a recurrent network that predicts the next audiovisual input." />
+          </a>
+          <a href="https://cns2026.sched.com/event/2PxKT/p006-disentangling-sensory-drivers-of-spatial-codes-with-recurrent-audiovisual-models-in-vr" target="_blank" rel="noopener" title="Example spatial rate maps with both senses, audio only and vision only">
+            <img src="images/cns2026-ratemaps.png" width="272" height="150" loading="lazy" alt="Spatial rate maps of four example units in three rows: audiovisual, audio only and vision only." />
+          </a>
+        </div>
+        <div class="pub-links">
+          <a href="https://cns2026.sched.com/event/2PxKT/p006-disentangling-sensory-drivers-of-spatial-codes-with-recurrent-audiovisual-models-in-vr" target="_blank" rel="noopener" class="link-badge">Poster Abstract (CNS*2026)</a>
+        </div>
       </div>
 
       <!-- Workshop -->

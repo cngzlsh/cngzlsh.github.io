@@ -445,6 +445,10 @@ section {
   object-fit: contain;
 }
 
+.pub-figures-sm img {
+  height: 140px;
+}
+
 .pub-abstract {
   margin-bottom: 0.85rem;
 }
