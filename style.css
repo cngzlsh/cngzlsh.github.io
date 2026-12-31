@@ -583,19 +583,21 @@ footer {
   gap: 1rem;
 }
 
-/* Small logo beside a card subtitle */
+/* Date with a small logo underneath */
+.card-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.4rem;
+}
+
 .inline-logo {
-  display: inline-block;
-  vertical-align: middle;
-  margin-left: 0.35rem;
   border-radius: 4px;
   overflow: hidden;
 }
 
 .inline-logo img {
   display: block;
-  width: auto;
-  height: 20px;
 }
 
 .card-body p + .pub-links {
@@ -618,6 +620,9 @@ footer {
   }
   .card-header {
     flex-direction: column;
+    align-items: flex-start;
+  }
+  .card-side {
     align-items: flex-start;
   }
 }
