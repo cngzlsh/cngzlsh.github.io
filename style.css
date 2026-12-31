@@ -583,15 +583,11 @@ footer {
   gap: 1rem;
 }
 
-/* Date with a small logo underneath */
-.card-side {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 0.4rem;
-}
-
+/* Small logo in front of a card subtitle */
 .inline-logo {
+  display: inline-block;
+  vertical-align: middle;
+  margin: -2px 0.5rem 0 0;
   border-radius: 4px;
   overflow: hidden;
 }
@@ -620,9 +616,6 @@ footer {
   }
   .card-header {
     flex-direction: column;
-    align-items: flex-start;
-  }
-  .card-side {
     align-items: flex-start;
   }
 }
