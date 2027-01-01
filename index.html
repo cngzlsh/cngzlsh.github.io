@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="style.css?v=20270101" />
+  <link rel="stylesheet" href="style.css?v=20270101b" />
 
   <!-- Apply saved/system theme before first paint to avoid a light-mode flash -->
   <script>
@@ -81,9 +81,9 @@
         <span>Machine Learning Engineer</span>
       </div>
       <div class="hero-desc">
-        <p>I am a PhD candidate at <b>University College London (UCL)</b>, advised by <a href="https://profiles.ucl.ac.uk/6169-caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> and <a href="https://profiles.ucl.ac.uk/31788-jennifer-bizley" target="_blank" rel="noopener">Prof. Jennifer Bizley</a>. My research focuses on multimodal deep learning models of the hippocampal formation, where I examine the roles of sensory modalities driving the emergence and statistics of spatial cells. I am supported by the LIDo DTP.</p>
+        <p>I am a PhD candidate at <b>University College London (UCL)</b>, advised by <a href="https://profiles.ucl.ac.uk/6169-caswell-barry" target="_blank" rel="noopener">Prof. Caswell Barry</a> and <a href="https://profiles.ucl.ac.uk/31788-jennifer-bizley" target="_blank" rel="noopener">Prof. Jennifer Bizley</a>. My research focuses on multimodal deep learning models of the hippocampal formation, where I examine the roles of sensory modalities driving the emergence and <a href="#iclr-2027" title="Read the abstract of our ICLR 2027 paper">statistics</a> of spatial cells. I am supported by the <a href="https://www.lido-dtp.ac.uk" target="_blank" rel="noopener">LIDo DTP</a>.</p>
         <p>I also work as a Founding Engineer at the GetFitta Group, where I co-developed the <a href="https://www.phytapp.com/" target="_blank" rel="noopener">PhyT app</a>.</p>
-        <p>Previously, I was a research assistant at the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a>. I obtained my BSc in Natural Sciences and MSc in Machine Learning, both at UCL.</p>
+        <p>Previously, I was a research assistant at the <a href="https://barry-lab.com/" target="_blank" rel="noopener">Barry Lab</a>. I obtained my BSc in Natural Sciences and MSc in Machine Learning (<a href="https://drive.google.com/file/d/1KHlh_DnoRQztX4pc7-TVpLvDo2NMAxMP/view?usp=sharing" target="_blank" rel="noopener">thesis</a>), both at UCL, with a UCL Alumni Scholarship.</p>
       </div>
       
       <!-- Contact and External Links -->
@@ -147,6 +147,8 @@
             <p>Developing and deploying production ML models for clinical healthcare data, including multi-output neural networks, out-of-distribution validation pipelines, and backend inference integration.</p>
             <div class="pub-links">
               <a href="https://www.phytapp.com/" target="_blank" rel="noopener" class="link-badge">PhyT Website</a>
+              <a href="https://apps.apple.com/gb/app/phyt-the-body-composition-app/id6756327640" target="_blank" rel="noopener" class="link-badge">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.phyt.app&amp;hl=en_GB" target="_blank" rel="noopener" class="link-badge">Google Play</a>
             </div>
           </div>
         </article>
@@ -193,7 +195,7 @@
       </div>
 
       <!-- ICLR Poster: Sensory Geometry -->
-      <div class="pub-item">
+      <div class="pub-item" id="iclr-2027">
         <div class="pub-header">
           <span class="type-pill">Poster</span>
           <span class="card-meta">San Francisco &bull; April 2027</span>
@@ -309,11 +311,44 @@
       </div>
 
       <div class="card-list">
+        <!-- PhyT backend (not public; the login address is encrypted, see script below) -->
         <article class="card">
           <div class="card-header">
             <div>
               <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
-                <span class="type-pill">Fun Project &bull; Open Source</span>
+                <span class="type-pill">Not Public</span>
+                <span class="card-meta">Password protected</span>
+              </div>
+              <h3 class="card-title">PhyT Backend &amp; Monitoring Dashboard</h3>
+              <div class="card-subtitle"><a href="https://www.phytapp.com/" target="_blank" rel="noopener" class="inline-logo" title="PhyT: The Body Composition App"><img src="images/phyt-logo.png" width="51" height="18" alt="PhyT" /></a>The GetFitta Group</div>
+            </div>
+          </div>
+          <div class="card-body">
+            <p>
+              Co-developed a production and business monitoring dashboard for the PhyT app, covering real-time statistical flagging, audit trails, dataset drift, and revenue and subscriber tracking. Behind it, a PyTorch model served on AWS Lambda predicts 29 body-composition targets, with an anomaly-detection layer that flags out-of-distribution inputs.
+            </p>
+            <div class="skill-tags" style="margin-top: 0.75rem; margin-bottom: 0.85rem;">
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">PyTorch</span>
+              <span class="skill-tag">SQLite</span>
+              <span class="skill-tag">AWS Lambda</span>
+            </div>
+            <div class="pub-links">
+              <button type="button" class="link-badge" id="admin-btn" aria-expanded="false" aria-controls="admin-form">Admin Login (password protected)</button>
+            </div>
+            <form class="unlock-form" id="admin-form" data-locked="M55N/kAcf0R3vKDJcbp2jw==.aYS4qoDI6GA6H5z/.w+OeV1jB6HtYRaj49LQ7O2X4olGvJvASeNzvZHVu1zRLTGmKXF5tFzjPI57ioCMH+bwinFrNGhiWrWXH1cWiMN2W" hidden>
+              <input type="password" id="admin-password" aria-label="Password" placeholder="Password" autocomplete="off" required />
+              <button type="submit" class="link-badge">Open</button>
+              <span class="unlock-status" id="admin-status" role="status"></span>
+            </form>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <div>
+              <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
+                <span class="type-pill">Open Source</span>
                 <span class="card-meta">Aug 2026</span>
               </div>
               <h3 class="card-title">LLM Fine-Tuning for Citation-Grounded Question Answering</h3>
@@ -592,6 +627,49 @@
     });
     document.addEventListener('click', e => {
       if (!navBar.contains(e.target)) setMenuOpen(false);
+    });
+
+    // Links to a publication (e.g. #iclr-2027) also expand its abstract
+    function openLinkedAbstract(hash) {
+      const item = hash.length > 1 && document.getElementById(hash.slice(1));
+      const abstract = item && item.querySelector('details.pub-abstract');
+      if (abstract) abstract.open = true;
+    }
+    document.querySelectorAll('.hero-desc a[href^="#"]').forEach(link => {
+      link.addEventListener('click', () => openLinkedAbstract(link.hash));
+    });
+    window.addEventListener('hashchange', () => openLinkedAbstract(location.hash));
+    openLinkedAbstract(location.hash);
+
+    // Admin login: the address is stored encrypted (AES-GCM, key derived from the password)
+    const adminBtn = document.getElementById('admin-btn');
+    const adminForm = document.getElementById('admin-form');
+    const adminPassword = document.getElementById('admin-password');
+    const adminStatus = document.getElementById('admin-status');
+
+    async function unlock(blob, password) {
+      const [salt, iv, data] = blob.split('.').map(s => Uint8Array.from(atob(s), ch => ch.charCodeAt(0)));
+      const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: 600000 }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      return new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, key, data));
+    }
+
+    adminBtn.addEventListener('click', () => {
+      adminForm.hidden = !adminForm.hidden;
+      adminBtn.setAttribute('aria-expanded', String(!adminForm.hidden));
+      if (!adminForm.hidden) adminPassword.focus();
+    });
+    adminForm.addEventListener('submit', async e => {
+      e.preventDefault();
+      adminStatus.textContent = 'Checking…';
+      try {
+        const url = await unlock(adminForm.dataset.locked, adminPassword.value.trim());
+        adminStatus.textContent = '';
+        adminForm.reset();
+        window.location.assign(url);
+      } catch (err) {
+        adminStatus.textContent = 'Incorrect password';
+      }
     });
 
     // Update copyright year dynamically

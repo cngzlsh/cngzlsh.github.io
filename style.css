@@ -420,6 +420,11 @@ section {
   line-height: 1.55;
 }
 
+/* Keep linked publications clear of the sticky nav */
+.pub-item[id] {
+  scroll-margin-top: 80px;
+}
+
 .pub-figures {
   display: flex;
   flex-wrap: wrap;
@@ -490,6 +495,37 @@ section {
   background: var(--primary);
   color: #ffffff;
   border-color: var(--primary);
+}
+
+button.link-badge {
+  font-family: inherit;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+/* Password form for the admin link */
+.unlock-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+}
+.unlock-form[hidden] {
+  display: none;
+}
+.unlock-form input {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  background: var(--bg-page);
+  color: var(--text-main);
+}
+.unlock-status {
+  font-size: 0.85rem;
+  color: var(--text-muted);
 }
 
 /* Skills Grid */
